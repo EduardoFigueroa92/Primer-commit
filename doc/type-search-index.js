@@ -1,0 +1,1 @@
+typeSearchIndex = [{"p":"agenda2025","l":"Agenda"},{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"agenda2025","l":"Aplicacion"}];updateSearchResults();
